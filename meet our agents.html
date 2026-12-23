@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meet Our Agents</title>
+    <meta name="description" content="Dream Home Finder helps you search for properties,
+            explore available homes and connect with estate agents to find your perfect home.">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
+    <link rel="stylesheet" href="CSS/agents.css">
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+
+    <!-- These are the website pages or links -->
+
+    <nav class="navbar navbar-expand-md bg-white navbar-light">
+        <a class="navbar-brand" href="index.html"><img src="assets/icons/gps.png" alt="Logo" style="width: 50px">
+            <span>Dream Home Finder</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#collapsibleNavbar">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="collapsibleNavbar">
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item active"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="search Properties.html">Search Properties</a></li>
+                <li class="nav-item"><a class="nav-link" href="meet our agents.html">Meet Our Agents</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="our services.html">Our Services</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+
+    <main class="container agents-page my-5">
+
+        <!-- TAB SECTION: Page Heading
+             I used Bootstrap's text-center class to position the page heading centrally. -->
+        <h1 class="text-center mb-4">Meet Our Agents</h1>
+
+        <!-- TAB SECTION: Introduction
+             I added a short introduction explaining the services provided by the company's agents. -->
+        <p class="text-center agents-intro">
+            At Dream Home Finder, our dedicated team of property professionals
+            is committed to helping customers discover their ideal homes.
+            Our experienced agents provide personalised advice, property
+            recommendations and support throughout the home-buying process.
+            Whether you're searching for your first property or exploring
+            investment opportunities, our team is here to help you make
+            confident decisions.
+        </p>
+
+
+        <!-- TAB SECTION: Bootstrap Tab Navigation
+             I used Bootstrap's nav-tabs class to create two categories of property agents. -->
+        <ul class="nav nav-tabs justify-content-center mt-4" role="tablist">
+
+            <!-- TAB SECTION: Tab Functionality
+                 I used data-toggle="tab" to make the tabs interactive and active to identify the selected tab. -->
+            <li class="nav-item">
+                <a class="nav-link active" data-toggle="tab"
+                   href="#residential-agents">
+                    Residential Agents
+                </a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" data-toggle="tab"
+                   href="#luxury-agents">
+                    Luxury Property Agents
+                </a>
+            </li>
+
+        </ul>
+
+
+        <!-- TAB SECTION: Tab Content Container
+             I used tab-content to organise the information displayed when switching between tabs. -->
+        <div class="tab-content mt-4">
+
+            <!-- TAB SECTION: Residential Agents Panel
+                 I used tab-pane and show active to display the residential agents when the page first loads. -->
+            <div id="residential-agents" class="tab-pane fade show active">
+
+                <!-- TAB SECTION: Rows and Columns
+                     I used Bootstrap's row and col-md-6 classes to display two agents per row on larger screens. -->
+                <div class="row">
+
+                    <!-- TAB SECTION: Agent Card
+                         I used Bootstrap's card class to display each agent's details in a structured layout. -->
+                    <div class="col-md-6 mb-4">
+                        <div class="card agent-card h-100">
+
+                            <!-- TAB SECTION: Agent Image
+                                 I used card-img-top to position the agent's photograph above their information. -->
+                            <img src="assets/images/agent1.jpg"
+                                 class="card-img-top"
+                                 alt="Agent 1">
+
+                            <div class="card-body">
+                                <h5 class="card-title">Barry Brickhouse</h5>
+                                <p class="agent-role">Residential Property Agent</p>
+                                <p class="card-text">
+                                    Barry specialises in helping first-time buyers
+                                    find affordable and comfortable homes.
+                                </p>
+
+                                <!-- TAB SECTION: Contact Agent Button
+                                     I used Bootstrap's btn classes to create a link to the Contact page. -->
+                                <a href="contact.html" class="btn btn-primary">
+                                    Contact Agent
+                                </a>
+                            </div>
+
+                        </div>
+                    </div>
+
+
+                    <!-- Agent 2 -->
+                    <div class="col-md-6 mb-4">
+                        <div class="card agent-card h-100">
+
+                            <img src="assets/images/agent2.jpg"
+                                 class="card-img-top"
+                                 alt="Agent 2">
+
+                            <div class="card-body">
+                                <h5 class="card-title">Penny Penthouse</h5>
+                                <p class="agent-role">Residential Property Agent</p>
+                                <p class="card-text">
+                                    Penny helps families discover spacious homes
+                                    that suit their lifestyles and budgets.
+                                </p>
+
+                                <a href="contact.html" class="btn btn-primary">
+                                    Contact Agent
+                                </a>
+                            </div>
+
+                        </div>
+                    </div>
+
+
+                    <!-- Agent 3 -->
+                    <div class="col-md-6 mb-4">
+                        <div class="card agent-card h-100">
+
+                            <img src="assets/images/agent3.jpg"
+                                 class="card-img-top"
+                                 alt="Agent 3">
+
+                            <div class="card-body">
+                                <h5 class="card-title">Harry Houseworth</h5>
+                                <p class="agent-role">Property Consultant</p>
+                                <p class="card-text">
+                                    Harry provides guidance on property viewings,
+                                    house prices and suitable locations.
+                                </p>
+
+                                <a href="contact.html" class="btn btn-primary">
+                                    Contact Agent
+                                </a>
+                            </div>
+
+                        </div>
+                    </div>
+
+
+                    <!-- Agent 4 -->
+                    <div class="col-md-6 mb-4">
+                        <div class="card agent-card h-100">
+
+                            <img src="assets/images/agent4.jpg"
+                                 class="card-img-top"
+                                 alt="Agent 4">
+
+                            <div class="card-body">
+                                <h5 class="card-title">Sally Soldit</h5>
+                                <p class="agent-role">Sales Negotiator</p>
+                                <p class="card-text">
+                                    Sally supports customers during property
+                                    negotiations and purchasing decisions.
+                                </p>
+
+                                <a href="contact.html" class="btn btn-primary">
+                                    Contact Agent
+                                </a>
+                            </div>
+
+                        </div>
+                    </div>
+
+
+                    <!-- Agent 5 -->
+                    <div class="col-md-6 mb-4">
+                        <div class="card agent-card h-100">
+
+                            <img src="assets/images/agent5.png"
+                                 class="card-img-top"
+                                 alt="Agent 5">
+
+                            <div class="card-body">
+                                <h5 class="card-title">Molly Mortgage</h5>
+                                <p class="agent-role">Property Adviser</p>
+                                <p class="card-text">
+                                    Molly helps customers understand their
+                                    property options and financial considerations.
+                                </p>
+
+                                <a href="contact.html" class="btn btn-primary">
+                                    Contact Agent
+                                </a>
+                            </div>
+
+                        </div>
+                    </div>
+
+
+                    <!-- Agent 6 -->
+                    <div class="col-md-6 mb-4">
+                        <div class="card agent-card h-100">
+
+                            <img src="assets/images/agent6.jpg"
+                                 class="card-img-top"
+                                 alt="Agent 6">
+
+                            <div class="card-body">
+                                <h5 class="card-title">Tommy Townhouse</h5>
+                                <p class="agent-role">Residential Property Agent</p>
+                                <p class="card-text">
+                                    Tommy specialises in townhouses, apartments
+                                    and properties in busy city locations.
+                                </p>
+
+                                <a href="contact.html" class="btn btn-primary">
+                                    Contact Agent
+                                </a>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- TAB SECTION: Luxury Property Agents Panel
+                 I created a second tab panel to display agents specialising in luxury properties. -->
+            <div id="luxury-agents" class="tab-pane fade">
+
+                <div class="row">
+
+                    <!-- Agent 7 -->
+                    <div class="col-md-6 mb-4">
+                        <div class="card agent-card h-100">
+
+                            <img src="assets/images/agent7.jpg"
+                                 class="card-img-top" alt="Agent 7">
+
+                            <div class="card-body">
+                                <h5 class="card-title">Richard Richman</h5>
+                                <p class="agent-role">Luxury Property Consultant</p>
+                                <p class="card-text">
+                                    Richard specialises in luxury homes,
+                                    exclusive estates and premium properties.
+                                </p>
+
+                                <a href="contact.html" class="btn btn-primary">
+                                    Contact Agent
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <!-- Agent 8 -->
+                    <div class="col-md-6 mb-4">
+                        <div class="card agent-card h-100">
+
+                            <img src="assets/images/agent8.jpg"
+                                 class="card-img-top" alt="Agent 8">
+
+                            <div class="card-body">
+                                <h5 class="card-title">Victoria Villa</h5>
+                                <p class="agent-role">Luxury Property Agent</p>
+                                <p class="card-text">
+                                    Victoria helps clients discover elegant
+                                    villas and exclusive residential properties.
+                                </p>
+
+                                <a href="contact.html" class="btn btn-primary">
+                                    Contact Agent
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <!-- Agent 9 -->
+                    <div class="col-md-6 mb-4">
+                        <div class="card agent-card h-100">
+
+                            <img src="assets/images/agent9.jpg"
+                                 class="card-img-top" alt="Agent 9">
+
+                            <div class="card-body">
+                                <h5 class="card-title">Oliver Oakwood</h5>
+                                <p class="agent-role">Estate Property Specialist</p>
+                                <p class="card-text">
+                                    Oliver works with clients interested in
+                                    countryside estates and large family homes.
+                                </p>
+
+                                <a href="contact.html" class="btn btn-primary">
+                                    Contact Agent
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <!-- Agent 10 -->
+                    <div class="col-md-6 mb-4">
+                        <div class="card agent-card h-100">
+
+                            <img src="assets/images/agent10.jpg"
+                                 class="card-img-top" alt="Agent 10">
+
+                            <div class="card-body">
+                                <h5 class="card-title">Chloe Cashmore</h5>
+                                <p class="agent-role">Luxury Sales Consultant</p>
+                                <p class="card-text">
+                                    Chloe provides personalised assistance
+                                    to customers purchasing premium homes.
+                                </p>
+
+                                <a href="contact.html" class="btn btn-primary">
+                                    Contact Agent
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <!-- Agent 11 -->
+                    <div class="col-md-6 mb-4">
+                        <div class="card agent-card h-100">
+
+                            <img src="assets/images/agent11.jpg"
+                                 class="card-img-top" alt="Agent 11">
+
+                            <div class="card-body">
+                                <h5 class="card-title">Freddie Fortune</h5>
+                                <p class="agent-role">Investment Property Agent</p>
+                                <p class="card-text">
+                                    Freddie helps investors explore premium
+                                    property opportunities and market trends.
+                                </p>
+
+                                <a href="contact.html" class="btn btn-primary">
+                                    Contact Agent
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <!-- Agent 12 -->
+                    <div class="col-md-6 mb-4">
+                        <div class="card agent-card h-100">
+
+                            <img src="assets/images/agent12.jpg"
+                                 class="card-img-top" alt="Agent 12">
+
+                            <div class="card-body">
+                                <h5 class="card-title">Bella Buckingham</h5>
+                                <p class="agent-role">International Property Agent</p>
+                                <p class="card-text">
+                                    Bella assists clients searching for
+                                    exclusive properties in international markets.
+                                </p>
+
+                                <a href="contact.html" class="btn btn-primary">
+                                    Contact Agent
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <footer class="footer">
+        <p>&copy; <span id="year"></span> Dream Home Finder. All Rights Reserved.</p>
+
+        <div class="social-icons">
+            <a href="https://facebook.com"><img src="assets/icons/facebook.png" alt="facebook"></a>
+            <a href="https://instagram.com"><img src="assets/icons/instagram.png" alt="instagram"></a>
+            <a href="https://youtube.com"><img src="assets/icons/youtube.png" alt="youtube"></a>
+        </div>
+
+        <script>
+            document.getElementById("year").textContent = new Date().getFullYear();
+        </script>
+    </footer>
+
+
+    <script src="https://code.jquery.com/jquery-3.4.1.slim.min.js" integrity="sha384-J6qa4849blE2+poT4WnyKhv5vZF5SrPo0iEjwBvKU7imGFAV0wwj1yYfoRSJoZ+n" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/js/bootstrap.min.js" integrity="sha384-wfSDF2E50Y2D1uUdj0O3uMBJnjuUD4Ih7YwaYd1iqfktj0Uod8GCExl3Og8ifwB6" crossorigin="anonymous"></script>
+    <script src="JS/basic.js"></script>
+
+</body>
+</html>

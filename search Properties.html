@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Search Properties</title>
+  <meta name="description" content="Dream Home Finder helps you search for properties,
+                explore available homes and connect with estate agents to find your perfect home.">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/css/bootstrap.min.css"
+    integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+  <!-- These are the website pages or links -->
+
+  <nav class="navbar navbar-expand-md bg-white navbar-light">
+    <a class="navbar-brand" href="index.html"><img src="assets/icons/gps.png" alt="Logo" style="width: 50px">
+      <span>Dream Home Finder</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#collapsibleNavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="collapsibleNavbar">
+      <ul class="navbar-nav ml-auto">
+        <li class="nav-item active"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="search Properties.html">Search Properties</a></li>
+        <li class="nav-item"><a class="nav-link" href="meet our agents.html">Meet Our Agents</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="our services.html">Our Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+
+  <div class="hero-section">
+    <img src="assets/images/house 1.jpg" alt="House" class="hero-image" width="1000px" height="500px">
+
+    <div class="hero-overlay">
+      <h1>Find your perfect home today!</h1>
+
+      <form class="search-form" id="searchForm">
+
+        <input type="text" id="searchLocation" placeholder="Location">
+
+        <select id="searchPrice">
+          <option value="">Price</option>
+          <option value="500000">Up to $500,000</option>
+          <option value="1000000">Up to $1,000,000</option>
+          <option value="5000000">Up to $5,000,000</option>
+        </select>
+
+        <select id="searchType">
+          <option value="">Property Type</option>
+          <option value="Apartment">Apartment</option>
+          <option value="Duplex">Duplex</option>
+          <option value="Bungalow">Bungalow</option>
+        </select>
+
+        <button type="submit">Search</button>
+      </form>
+
+    </div>
+  </div>
+
+
+  <!-- CARD SECTION: Property Listings
+       I created a listings section to display the available properties on Dream Home Finder. -->
+  <h1>Listings</h1>
+
+  <div>
+
+    <!-- CARD SECTION: Card Container
+         I used a card container to organise the property listings into a grid layout. -->
+    <div class="card-container">
+
+      <!-- CARD SECTION: Individual Property Card
+           I used the card class to create individual property listings with unique IDs. -->
+      <div class="card" id="house1">
+
+        <!-- CARD SECTION: Property Image
+             I added an image to visually showcase each property. -->
+        <img src="assets/images/house 2.jpg" class="card-img">
+
+        <!-- CARD SECTION: Property Information
+             I displayed the property's title, price and location to help visitors compare listings. -->
+        <h3 class="card-title">4-Bedroom House</h3>
+        <p class="card-price">$700,000</p>
+        <p class="card-location">Lekki Phase 1</p>
+
+        <!-- CARD SECTION: View Details Button
+             I added a button that calls a JavaScript function to display additional property information. -->
+        <button class="card-btn" id="button-one" onclick=" showDetails('house1')">View Details</button>
+      </div>
+
+
+      <div class="card" id="house2">
+        <img src="assets/images/house 3.jpg" class="card-img">
+        <h3 class="card-title">3-Bedroom House</h3>
+        <p class="card-price">$1,000,000</p>
+        <p class="card-location">Parkview Estate</p>
+        <button class="card-btn" id="button-two">View Details</button>
+      </div>
+
+
+      <div class="card" id="house3">
+        <img src="assets/images/house 4.jpg" class="card-img">
+        <h3 class="card-title">4-Bedroom House</h3>
+        <p class="card-price">$1,500,000</p>
+        <p class="card-location">Westminister London </p>
+        <button class="card-btn" id="button-three">View Details</button>
+      </div>
+
+
+      <div class="card" id="house4">
+        <img src="assets/images/house 5.jpg" class="card-img">
+        <h3 class="card-title">5-Bedroom House</h3>
+        <p class="card-price">$5,000,000</p>
+        <p class="card-location">Eko Atlantic</p>
+        <button class="card-btn" id="button-four">View Details</button>
+      </div>
+
+
+      <div class="card" id="house5">
+        <img src="assets/images/house 6.jpg" class="card-img">
+        <h3 class="card-title">7-Bedroom House</h3>
+        <p class="card-price">$6,000,000</p>
+        <p class="card-location">Clinton Road</p>
+        <button class="card-btn" id="button-five">View Details</button>
+      </div>
+
+
+      <div class="card" id="house6">
+        <img src="assets/images/house 7.jpg" class="card-img">
+        <h3 class="card-title">7-Bedroom House</h3>
+        <p class="card-price">$10,000,000</p>
+        <p class="card-location">South Africa</p>
+        <button class="card-btn" id="button-six">View Details</button>
+      </div>
+
+
+      <div class="card" id="house7">
+        <img src="assets/images/house 8.jpeg" class="card-img">
+        <h3 class="card-title">5-Bedroom House</h3>
+        <p class="card-price">$3,000,000</p>
+        <p class="card-location">Victoria Island</p>
+        <button class="card-btn" id="button-seven">View Details</button>
+      </div>
+
+
+      <div class="card" id="house8">
+        <img src="assets/images/house 9.jpg" class="card-img">
+        <h3 class="card-title">6-Bedroom House</h3>
+        <p class="card-price">$4,000,000</p>
+        <p class="card-location">Swizterland</p>
+        <button class="card-btn" id="button-eight">View Details</button>
+      </div>
+
+
+      <div class="card" id="house9">
+        <img src="assets/images/house 10.jpg" class="card-img">
+        <h3 class="card-title">4-Bedroom House</h3>
+        <p class="card-price">$8,000,000</p>
+        <p class="card-location">Chelsea South London</p>
+        <button class="card-btn" id="button-nine">View Details</button>
+      </div>
+
+
+      <div class="card" id="house10">
+        <img src="assets/images/house 11.jpg" class="card-img">
+        <h3 class="card-title">4-Bedroom House</h3>
+        <p class="card-price">$900,000</p>
+        <p class="card-location">Manchester</p>
+        <button class="card-btn" id="button-ten">View Details</button>
+      </div>
+
+
+      <div class="card" id="house11">
+        <img src="assets/images/house 12.jpg" class="card-img">
+        <h3 class="card-title">6-Bedroom House</h3>
+        <p class="card-price">$11,000,000</p>
+        <p class="card-location">Ibeju Lekki</p>
+        <button class="card-btn" id="button-eleven">View Details</button>
+      </div>
+
+
+      <div class="card" id="house12">
+        <img src="assets/images/house 13.jpg" class="card-img">
+        <h3 class="card-title">6-Bedroom House</h3>
+        <p class="card-price">$500,000</p>
+        <p class="card-location">Croydon</p>
+        <button class="card-btn" id="button-twelve">View Details</button>
+      </div>
+
+
+      <div class="card" id="house13">
+        <img src="assets/images/house 14.png" class="card-img">
+        <h3 class="card-title">5-Bedroom House</h3>
+        <p class="card-price">$30,000,000</p>
+        <p class="card-location">Burkingham Palace Rd</p>
+        <button class="card-btn" id="button-thirteen">View Details</button>
+      </div>
+
+
+      <div class="card" id="house14">
+        <img src="assets/images/house 15.jpeg" class="card-img">
+        <h3 class="card-title">3-Bedroom House</h3>
+        <p class="card-price">$1,000,000</p>
+        <p class="card-location">Parkview Estate</p>
+        <button class="card-btn" id="button-fourteen">View Details</button>
+      </div>
+
+
+      <div class="card" id="house15">
+        <img src="assets/images/house 3.jpg" class="card-img">
+        <h3 class="card-title">6-Bedroom House</h3>
+        <p class="card-price">$800,000</p>
+        <p class="card-location">Eti-Osa</p>
+        <button class="card-btn" id="button-fifteen">View Details</button>
+      </div>
+
+    </div>
+  </div>
+
+
+  <!-- CARD SECTION: Property Details Modal
+       I created a modal container to display additional information about a selected property. -->
+  <div id="details-panel" class="modal">
+    <div class="modal-content">
+      <span class="close-btn">&times;</span>
+    </div>
+  </div>
+
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Dream Home Finder. All Rights Reserved.</p>
+
+    <div class="social-icons">
+      <a href="https://facebook.com"><img src="assets/icons/facebook.png" alt="facebook"></a>
+      <a href="https://instagram.com"><img src="assets/icons/instagram.png" alt="instagram"></a>
+      <a href="https://youtube.com"><img src="assets/icons/youtube.png" alt="youtube"></a>
+    </div>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </footer>
+
+
+  <script src="https://code.jquery.com/jquery-3.4.1.slim.min.js"
+    integrity="sha384-J6qa4849blE2+poT4WnyKhv5vZF5SrPo0iEjwBvKU7imGFAV0wwj1yYfoRSJoZ+n"
+    crossorigin="anonymous"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"
+    integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo"
+    crossorigin="anonymous"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/js/bootstrap.min.js"
+    integrity="sha384-wfSDF2E50Y2D1uUdj0O3uMBJnjuUD4Ih7YwaYd1iqfktj0Uod8GCExl3Og8ifwB6"
+    crossorigin="anonymous"></script>
+
+  <script src="JS/basic.js"></script>
+
+</body>
+</html>

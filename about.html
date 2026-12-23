@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About</title>
+    <meta name="description" content="Dream Home Finder helps you search for properties, 
+                explore available homes and connect with estate agents to find your perfect home.">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/css/bootstrap.min.css"
+        integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+    <!-- These are the website pages or links -->
+
+    <nav class="navbar navbar-expand-md bg-white navbar-light">
+        <a class="navbar-brand" href="index.html"><img src="assets/icons/gps.png" alt="Logo" style="width: 50px">
+            <span>Dream Home Finder</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#collapsibleNavbar">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="collapsibleNavbar">
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item active"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="search Properties.html">Search Properties</a></li>
+                <li class="nav-item"><a class="nav-link" href="meet our agents.html">Meet Our Agents</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="our services.html">Our Services</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+
+    <main class="about-page">
+
+        <!-- ACCORDION: Page Heading
+             I added a heading to identify the About Dream Home Finder section. -->
+        <h1 class="about-title">About Dream Home Finder</h1>
+
+
+        <!-- ACCORDION: Accordion Container
+             I used a Bootstrap container to organise the expandable company information sections. -->
+        <section class="about-accordion">
+
+            <div class="container">
+
+                <div id="accordion">
+
+
+                    <!-- ACCORDION: First Accordion Card
+                         I used Bootstrap's card class to create an expandable section containing the company's story. -->
+                    <div class="card">
+
+                        <!-- ACCORDION: Accordion Header
+                             I created a clickable heading that allows visitors to expand or collapse the section. -->
+                        <div class="card-header">
+                            <a class="card-link" data-toggle="collapse" href="#collapseOne">
+                                Our Story
+                            </a>
+                        </div>
+
+                        <!-- ACCORDION: Collapse Functionality
+                             I used Bootstrap's collapse class to control visibility, while show opens the first section by default. -->
+                        <div id="collapseOne" class="collapse show" data-parent="#accordion">
+
+                            <!-- ACCORDION: Content Layout
+                                 I used Bootstrap's row and column classes to arrange the text and image side by side. -->
+                            <div class="card-body">
+                                <div class="row align-items-center">
+
+                                    <!-- ACCORDION: Company Description
+                                         I added information explaining the company's background and development. -->
+                                    <div class="col-md-7 accordion-text">
+                                        <p>
+                                            Dream Home Finder was established in 2020 with a simple
+                                            ambition: to make finding the perfect home easier, faster
+                                            and more accessible for everyone. The idea behind the
+                                            company began when a small group of property enthusiasts
+                                            recognised how frustrating and time-consuming searching
+                                            for a suitable home could be. Many people struggled to
+                                            find reliable property information, compare house prices
+                                            and connect with estate agents who understood their needs.
+                                            Determined to change this experience, the founders created
+                                            Dream Home Finder, a property search and housing consultancy
+                                            company dedicated to connecting people with homes that match
+                                            their lifestyles and budgets. What started as a small
+                                            business helping local customers explore available properties
+                                            gradually developed into a growing organisation with a team
+                                            of 12 employees. Since its establishment, Dream Home Finder
+                                            has continued to expand its services, combining property
+                                            knowledge with modern digital technology to make searching
+                                            for a home a more convenient and enjoyable experience.
+                                        </p>
+                                    </div>
+
+                                    <!-- ACCORDION: Responsive Image
+                                         I used the img-fluid class to make the property image resize with its container. -->
+                                    <div class="col-md-5 accordion-image">
+                                        <img src="assets/images/House 29 indoors.jpg" alt="Modern living room"
+                                            class="img-fluid">
+                                    </div>
+
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+
+                    <!-- ACCORDION: Second Accordion Card
+                         I created a second expandable section explaining the company's services. -->
+                    <div class="card">
+
+                        <div class="card-header">
+                            <a class="collapsed card-link" data-toggle="collapse" href="#collapseTwo">
+                                What We Do
+                            </a>
+                        </div>
+
+                        <div id="collapseTwo" class="collapse" data-parent="#accordion">
+
+                            <div class="card-body">
+                                <div class="row align-items-center">
+
+                                    <div class="col-md-7 accordion-text">
+                                        <p>
+                                            At Dream Home Finder, we believe that finding a home should be an exciting
+                                            journey rather than a stressful
+                                            experience.
+                                            Our company specialises in helping individuals, couples and families
+                                            discover properties that suit their
+                                            requirements,
+                                            whether they are purchasing their first home, searching for a larger family
+                                            house or exploring investment
+                                            opportunities.
+                                            We provide a range of services, including property searches,
+                                            personalised house recommendations, property viewing arrangements and
+                                            professional guidance throughout the
+                                            home-buying process.
+                                            Our website allows customers to explore available properties, compare prices
+                                            and search for homes based on their
+                                            preferred location,
+                                            budget and property type. Visitors can also view important property
+                                            information, including the number of bedrooms,
+                                            bathrooms and contact details of the relevant estate agent. Behind these
+                                            services is our dedicated team of property
+                                            consultants, customer support representatives, marketing specialists and
+                                            website administrators,
+                                            who work together to provide customers with useful information and
+                                            assistance when making important property
+                                            decisions.
+                                        </p>
+                                    </div>
+
+                                    <div class="col-md-5 accordion-image">
+                                        <img src="assets/images/House 30 Indoors.jpg" alt="Property interior"
+                                            class="img-fluid">
+                                    </div>
+
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+
+                    <!-- ACCORDION: Third Accordion Card
+                         I added a section describing the company's growth and future ambitions. -->
+                    <div class="card">
+
+                        <div class="card-header">
+                            <a class="collapsed card-link" data-toggle="collapse" href="#collapseThree">
+                                Our Growth and Future
+                            </a>
+                        </div>
+
+                        <div id="collapseThree" class="collapse" data-parent="#accordion">
+
+                            <div class="card-body">
+                                <div class="row align-items-center">
+
+                                    <div class="col-md-7 accordion-text">
+                                        <p>
+                                            Over the years, Dream Home Finder has continued to develop its reputation as
+                                            a customer-focused property company
+                                            that values honesty, professionalism and innovation. As the housing market
+                                            continues to evolve, we recognise the
+                                            importance of adapting our services to meet the changing expectations of
+                                            home buyers and property investors. This
+                                            commitment has encouraged us to invest in digital solutions, improve our
+                                            online property listings and provide
+                                            ongoing training opportunities for our employees. We regularly welcome new
+                                            talent into the business and encourage
+                                            our staff to develop their knowledge of property markets, customer service
+                                            and emerging technologies. Looking
+                                            towards the future, our ambition is to expand our property network,
+                                            introduce more innovative online services and
+                                            help even more customers discover homes that meet their expectations. Above
+                                            all, we want Dream Home Finder to become
+                                            a trusted destination where people can explore properties confidently,
+                                            receive helpful guidance and take meaningful
+                                            steps towards finding a place they can truly call home.
+                                        </p>
+                                    </div>
+
+                                    <div class="col-md-5 accordion-image">
+                                        <img src="assets/images/Meeting.webp" alt="Team meeting" class="img-fluid">
+                                    </div>
+
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+
+                    <!-- ACCORDION: Fourth Accordion Card
+                         I created an additional section describing the company's proposed expansion plans. -->
+                    <div class="card">
+
+                        <div class="card-header">
+                            <a class="collapsed card-link" data-toggle="collapse" href="#collapseFour">
+                                Our Expansion Plans
+                            </a>
+                        </div>
+
+                        <div id="collapseFour" class="collapse" data-parent="#accordion">
+
+                            <div class="card-body">
+                                <div class="row align-items-center">
+
+                                    <div class="col-md-7 accordion-text">
+                                        <p>
+                                            As Dream Home Finder continues to grow, we are exploring
+                                            exciting opportunities to expand our services and reach
+                                            more customers across the United Kingdom and internationally.
+                                            Following the success of our existing property services,
+                                            the company is developing plans to establish new regional
+                                            offices in Manchester, Birmingham and Edinburgh, allowing
+                                            us to provide more personalised support to customers in
+                                            different locations. We are also considering partnerships
+                                            with independent estate agencies and property developers
+                                            to increase the number and variety of homes available
+                                            through our website. As part of this expansion, Dream Home
+                                            Finder aims to introduce virtual property tours, improved
+                                            property recommendations and dedicated support services
+                                            for customers interested in purchasing homes abroad.
+                                            Over the next five years, our ambition is to strengthen
+                                            our presence in the UK property market, expand our
+                                            international property listings and create additional
+                                            employment opportunities as the business develops.
+                                            Through these plans, we hope to make Dream Home Finder
+                                            an increasingly accessible and reliable platform for
+                                            people searching for their ideal homes.
+                                        </p>
+                                    </div>
+
+                                    <div class="col-md-5 accordion-image">
+                                        <img src="assets/images/expansion.jpg" alt="Team meeting" class="img-fluid">
+                                    </div>
+
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer class="footer ">
+        <p>&copy; <span id="year"></span> Dream Home Finder. All Rights Reserved.</p>
+
+        <div class="social-icons">
+            <a href="https://facebook.com"><img src="assets/icons/facebook.png" alt="facebook"></a>
+            <a href="https://instagram.com"><img src="assets/icons/instagram.png" alt="instagram"></a>
+            <a href="https://youtube.com"><img src="assets/icons/youtube.png" alt="youtube"></a>
+        </div>
+
+        <script>
+            document.getElementById("year").textContent = new Date().getFullYear();
+        </script>
+    </footer>
+
+
+    <script src="https://code.jquery.com/jquery-3.4.1.slim.min.js"
+        integrity="sha384-J6qa4849blE2+poT4WnyKhv5vZF5SrPo0iEjwBvKU7imGFAV0wwj1yYfoRSJoZ+n"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"
+        integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/js/bootstrap.min.js"
+        integrity="sha384-wfSDF2E50Y2D1uUdj0O3uMBJnjuUD4Ih7YwaYd1iqfktj0Uod8GCExl3Og8ifwB6"
+        crossorigin="anonymous"></script>
+    <script src="JS/basic.js"></script>
+</body>
+
+</html>

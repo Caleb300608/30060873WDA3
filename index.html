@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO: Website Title
+         I used the title element to identify Dream Home Finder in the browser tab. -->
+    <title>Dream Home Finder</title>
+
+    <!-- SEO: Meta Title
+         I added a meta title to provide additional information about the website. -->
+    <meta name="title" content="Dream Home Finder - Find Your Perfect Home">
+
+    <!-- SEO: Meta Description
+         I included a description explaining the website's services, which search engines may display in search results. -->
+    <meta name="description" content="Dream Home Finder helps you search for properties,
+                explore available homes and connect with estate agents to find your perfect home.">
+
+    <!-- SEO: Meta Keywords
+         I included property-related keywords to describe the website's content. -->
+    <meta name="keywords" content="Dream Home Finder, houses for sale, property search,
+            estate agents, buy a house, dream home, property listings">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="CSS/index.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION: Bootstrap Navigation Bar
+         I used Bootstrap classes to create a responsive navigation bar with a white background. -->
+    <nav class="navbar navbar-expand-md bg-white navbar-light">
+
+        <!-- NAVIGATION: Website Logo and Branding
+             I added the company logo and website name, linking them to the homepage. -->
+        <a class="navbar-brand" href="index.html">
+            <img src="assets/icons/gps.png" alt="Logo" style="width: 50px">
+            <span>Dream Home Finder</span>
+        </a>
+
+        <!-- NAVIGATION: Responsive Navigation Button
+             I used Bootstrap's navbar toggler to create a collapsible menu for smaller devices. -->
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#collapsibleNavbar">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- NAVIGATION: Navigation Links
+             I created links to the main website pages and used ml-auto to align them to the right. -->
+        <div class="collapse navbar-collapse" id="collapsibleNavbar">
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item active"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="search Properties.html">Search Properties</a></li>
+                <li class="nav-item"><a class="nav-link" href="meet our agents.html">Meet Our Agents</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="our services.html">Our Services</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+
+    <!-- MAIN: Homepage Heading
+         I used a Bootstrap container to organise the homepage heading and horizontal divider. -->
+    <div class="container">
+        <h3>Dream Home Finder</h3>
+        <hr>
+    </div>
+
+
+    <!-- HOMEPAGE SEARCH: Property Search Input
+         I created a search field where visitors can enter property names. -->
+    <div class="home-search-section">
+
+        <div class="header-search">
+            <input type="search" id="propertySearch"
+                   placeholder="Search for a property..."
+                   autocomplete="off">
+
+            <!-- HOMEPAGE SEARCH: Search Suggestions
+                 I added a container where JavaScript can display matching property suggestions. -->
+            <div id="searchSuggestions"></div>
+        </div>
+
+    </div>
+
+
+    <!-- CAROUSEL: Carousel Container
+         I created a carousel section to showcase featured property images on the homepage. -->
+    <section class="carousel">
+
+        <!-- CAROUSEL: Property Images
+             I added three property images, using the active class to identify the first displayed image. -->
+        <div class="slides">
+            <img src="assets/images/House 22.webp" class="slide active" alt="House 1">
+            <img src="assets/images/House 19.jpg" class="slide" alt="House 2">
+            <img src="assets/images/House 28.jpg" class="slide" alt="House 3">
+        </div>
+
+        <!-- CAROUSEL: Text Overlay
+             I added a heading and description to introduce Dream Home Finder to visitors. -->
+        <div class="carousel-content">
+            <h1>Find Your Dream Home Today</h1>
+
+            <p>
+                Explore beautiful properties and discover
+                the perfect place to call home.
+            </p>
+
+            <!-- CAROUSEL: Explore Properties Link
+                 I added a call-to-action link directing visitors to the Search Properties page. -->
+            <a href="search Properties.html" class="explore-btn">
+                Explore Properties
+            </a>
+        </div>
+
+        <!-- CAROUSEL: Navigation Buttons
+             I included previous and next buttons to allow visitors to navigate between images. -->
+        <button class="prev" aria-label="Previous image">&#10094;</button>
+        <button class="next" aria-label="Next image">&#10095;</button>
+
+    </section>
+
+
+    <!-- FOOTER: Footer Container
+         I created a footer to display copyright information and social media links. -->
+    <footer class="footer">
+
+        <!-- FOOTER: Copyright Information
+             I included copyright text to identify the website and display the current year. -->
+        <p>&copy; <span id="year"></span> Dream Home Finder. All Rights Reserved.</p>
+
+        <!-- FOOTER: Social Media Links
+             I added clickable icons linking to Facebook, Instagram and YouTube. -->
+        <div class="social-icons">
+            <a href="https://facebook.com"><img src="assets/icons/facebook.png" alt="facebook"></a>
+            <a href="https://instagram.com"><img src="assets/icons/instagram.png" alt="instagram"></a>
+            <a href="https://youtube.com"><img src="assets/icons/youtube.png" alt="youtube"></a>
+        </div>
+
+        <!-- FOOTER: Automatic Copyright Year
+             I used JavaScript to display the current year automatically. -->
+        <script>
+            document.getElementById("year").textContent = new Date().getFullYear();
+        </script>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT: Bootstrap Dependencies
+         I included jQuery, Popper.js and Bootstrap JavaScript to support interactive Bootstrap components. -->
+    <script src="https://code.jquery.com/jquery-3.4.1.slim.min.js" integrity="sha384-J6qa4849blE2+poT4WnyKhv5vZF5SrPo0iEjwBvKU7imGFAV0wwj1yYfoRSJoZ+n" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/js/bootstrap.min.js" integrity="sha384-wfSDF2E50Y2D1uUdj0O3uMBJnjuUD4Ih7YwaYd1iqfktj0Uod8GCExl3Og8ifwB6" crossorigin="anonymous"></script>
+
+    <!-- JAVASCRIPT: Homepage Functionality
+         I linked the homepage JavaScript file to support its interactive features. -->
+    <script src="JS/home.js"></script>
+
+    <!-- JAVASCRIPT: Shared Website Functionality
+         I linked a separate JavaScript file for functionality shared across the website. -->
+    <script src="JS/basic.js"></script>
+
+</body>
+
+</html>
